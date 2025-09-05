@@ -9,8 +9,8 @@ import UgcGallery from "./components/UgcGallery";
 
 function App() {
   //Instance ID
-  let InstanceId_Widget = "1029936";
-  let InstanceId_QA = "1063106";
+  let InstanceId_Widget = "380529";
+  let InstanceId_QA = "385088";
   let InstanceId_SEO = "";
   let InstanceId_Carousel = "";
   let InstanceId_StarRating = "";
@@ -19,7 +19,7 @@ function App() {
   let InstanceId_ReviewsTab = "";
 
   //Product ID
-  let ProductId = "";
+  let ProductId = "6984440348742";
 
   //Clipboard text here.
   let ClipBoardHeading = "Follow these steps to add this";
